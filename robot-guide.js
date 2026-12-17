@@ -7,7 +7,7 @@
     ['inicio', 'Oi, eu sou o Byte! Vou te mostrar em cinco passos quem é o Cauã e o que ele está construindo.'],
     ['sobre', 'A experiência do Cauã com rotinas administrativas despertou o interesse dele por automação. Hoje ele estuda ADS e Full Stack.'],
     ['habilidades', 'Ele usa HTML e CSS e está aprendendo JavaScript. Este passeio é um exemplo de interação na página.'],
-    ['projetos', 'A Nexora está em desenvolvimento. Você pode conhecer o processo e ver o código das telas de Login e Cadastro.'],
+    ['projetos', 'Aqui você pode ver o projeto de Login e Cadastro, que o Cauã criou para praticar formulários. O código está no GitHub.'],
     ['contato', 'Quer conversar com o Cauã? O formulário abre o Gmail para você revisar a mensagem antes de enviar.']
   ];
   let returnFocus = null;
